@@ -22,3 +22,5 @@ This folder preserves the Funding OS product direction as a first-class expansio
 Funding OS is initially a software and information service, not a fund manager, lender, custody provider or placement agent. Regulated financing functions are added only through appropriately authorised entities or partners after legal review.
 
 The 30,000% figure is a stretch scenario from a small denominator, not a forecast or recurring growth promise. Cash disbursed, compute consumed, credits granted, commitments, debt and platform revenue must remain separate metrics.
+
+- [Original pasted research input (verbatim text extraction)](RESEARCH_SOURCE_PASTED_TEXT_20261209-010519.txt) — archived source context for this expansion.
